@@ -1,0 +1,6 @@
+{
+  "ServerAddress": "localhost:8080",
+  "MaxArrayElements": 10,
+  "EnableLogging": true,
+  "NumberofClients": 3
+}
